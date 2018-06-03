@@ -1,2 +1,2 @@
-* www.linuxcommand.org 
-* https://linux.die.net/man/ - linux man pages
+* [Linuxcommand.org](www.linuxcommand.org )
+* [Linux Man Pages](https://linux.die.net/man/)
